@@ -13,6 +13,17 @@
   <link rel="canonical" id="canonicalUrl"
         href="https://anilbhilwada772-ai.github.io/smart-tech-r6/prompt-detail.html">
 
+<script>
+  const promptId = new URLSearchParams(window.location.search).get('id');
+
+  if (promptId) {
+    document.getElementById('canonicalUrl').href =
+      window.location.origin +
+      window.location.pathname +
+      '?id=' + encodeURIComponent(promptId);
+  }
+</script>
+
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Smart Tech R6">
